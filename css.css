@@ -1,0 +1,134 @@
+:root {
+    --primary-color: #2c3e50; /* Xanh than chuyên nghiệp */
+    --secondary-color: #16a085; /* Xanh ngọc sậm */
+    --accent-color: #e74c3c; /* Đỏ đô tạo điểm nhấn */
+    --bg-color: #f8f9fa;
+    --text-color: #34495e;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.8;
+}
+
+/* Thanh điều hướng hiện đại */
+nav {
+    background: white;
+    padding: 15px 0;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    text-align: center;
+}
+
+nav a {
+    color: var(--primary-color);
+    text-decoration: none;
+    margin: 0 20px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+nav a:hover {
+    color: var(--secondary-color);
+    border-bottom: 2px solid var(--secondary-color);
+    padding-bottom: 5px;
+}
+
+/* Header sang trọng */
+header {
+    background: linear-gradient(135deg, #2c3e50 0%, #1abc9c 100%);
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+    clip-path: polygon(0 0, 100% 0, 100% 85%, 0 100%); /* Tạo đường cắt chéo */
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+}
+
+/* Container nội dung */
+.container {
+    max-width: 1000px;
+    margin: -40px auto 40px; /* Đẩy nội dung lên trên header một chút */
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+/* Định dạng các mục địa danh */
+.spot {
+    margin-bottom: 40px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #eee;
+}
+
+.spot:last-child {
+    border-bottom: none;
+}
+
+.spot h3 {
+    color: var(--primary-color);
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+}
+
+.spot h3::before {
+    content: "📍"; /* Icon nhỏ xinh */
+    margin-right: 10px;
+}
+
+/* Bảng thành viên chuyên nghiệp */
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    margin-top: 20px;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid #eee;
+}
+
+th {
+    background-color: var(--primary-color);
+    color: white;
+    font-weight: 500;
+    padding: 15px;
+    text-align: left;
+}
+
+td {
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+tr:hover {
+    background-color: #f1f8f7;
+}
+
+/* Footer */
+footer {
+    background: var(--primary-color);
+    color: #bdc3c7;
+    text-align: center;
+    padding: 30px;
+    font-size: 0.9rem;
+}
